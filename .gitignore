@@ -1,0 +1,12 @@
+
+*.exe
+*.obj
+*.lib
+*.exp
+*.cubin
+*.fatbin
+__pycache__/
+*.pyc
+*.tmp
+*.log
+.vscode/
